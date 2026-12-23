@@ -1,0 +1,14 @@
+2026/12/10-11:31:03.765 16337a8 Reusing MANIFEST /Users/milespan/code/venus-webapp/e2e/.manual-profile-chrome/Default/IndexedDB/http_localhost_3000.indexeddb.leveldb/MANIFEST-000001
+2026/12/10-11:31:03.766 16337a8 Recovering log #86
+2026/12/10-11:31:03.770 16337a8 Reusing old log /Users/milespan/code/venus-webapp/e2e/.manual-profile-chrome/Default/IndexedDB/http_localhost_3000.indexeddb.leveldb/000086.log 
+2026/12/10-11:31:04.312 16337af Manual compaction at level-0 from '\x00'\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00(\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/10-11:31:04.313 16337ae Level-0 table #91: started
+2026/12/10-11:31:04.315 16337ae Level-0 table #91: 290055 bytes OK
+2026/12/10-11:31:04.315 16337ae Delete type=0 #86
+2026/12/10-11:31:04.316 16337a9 Manual compaction at level-0 from '\x00(\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00)\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/10-11:31:05.846 16337a8 Compacting 1@1 + 1@2 files
+2026/12/10-11:31:05.850 16337a8 Generated table #92@1: 520 keys, 430647 bytes
+2026/12/10-11:31:05.850 16337a8 Compacted 1@1 + 1@2 files => 430647 bytes
+2026/12/10-11:31:05.850 16337a8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/10-11:31:05.851 16337a8 Delete type=2 #88
+2026/12/10-11:31:05.851 16337a8 Delete type=2 #91

@@ -1,0 +1,8 @@
+{
+  "browserVersion": "158.0.8127.108",
+  "webdriver": false,
+  "webdriverType": "boolean",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "profileDir": "/Users/milespan/code/venus-webapp/e2e/.manual-profile-member",
+  "channel": "chrome"
+}

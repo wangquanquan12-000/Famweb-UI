@@ -1,0 +1,4 @@
+2026/12/10-11:31:10.668 16337a8 Reusing MANIFEST /Users/milespan/code/venus-webapp/e2e/.manual-profile-chrome/Default/IndexedDB/http_localhost_3000.indexeddb.leveldb/MANIFEST-000001
+2026/12/10-11:31:10.669 16337a8 Recovering log #90
+2026/12/10-11:31:10.669 16337a8 Reusing old log /Users/milespan/code/venus-webapp/e2e/.manual-profile-chrome/Default/IndexedDB/http_localhost_3000.indexeddb.leveldb/000090.log 
+2026/12/10-11:31:11.361 16337ae Manual compaction at level-0 from '\x00)\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00*\x00\x00\x00' @ 0 : 0; will stop at (end)

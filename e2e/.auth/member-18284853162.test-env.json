@@ -1,0 +1,76 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.1.1668636489.1796872372",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1831432372.901876,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_6X5BZZLM5B",
+      "value": "GS2.1.s1796872372$o1$g1$t1796872374$j58$l0$h0",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1831432374.918998,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://webapp.venus-test.link",
+      "localStorage": [
+        {
+          "name": "fambase-device-id",
+          "value": "web-04c18b65-33fb-4feb-9e71-1ef838f366cb"
+        },
+        {
+          "name": "fambase-login-user-id",
+          "value": "rWo4YXMALd"
+        },
+        {
+          "name": "fambase-auth-storage",
+          "value": "{\"state\":{\"token\":\"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoicldvNFlYTUFMZCIsImlhdCI6MTc5Njg3MjM3NywiZW52IjoidGVzdCJ9.DAUCByuljJwd926xIlLv8a7l-8whpwX3FG1VjGuIbcc\",\"refreshToken\":\"\",\"user\":{\"id\":\"rWo4YXMALd\",\"username\":\"Pdypdypdy\",\"fullname\":\"pdy66666\",\"avatar\":\"https://img.venus-test.link/portrait/16yGz3WA5w/82920f68f1c611f09792ee1880ec7969.jpeg?width=200\",\"bio\":\"\",\"is_vip\":false,\"phone\":\"+86 1*******162\",\"email\":\"\",\"level\":0,\"created_at\":\"2026-12-10T03:12:56.277Z\",\"updated_at\":\"2026-12-10T03:12:56.277Z\"},\"isAuthenticated\":true,\"deviceId\":\"web-04c18b65-33fb-4feb-9e71-1ef838f366cb\",\"accounts\":[],\"devices\":[]},\"version\":0}"
+        },
+        {
+          "name": "fambase_active_tab_id",
+          "value": "{\"id\":\"1796872372865_2whmpab9n\",\"timestamp\":1796872372866}"
+        },
+        {
+          "name": "vConsole_switch_x",
+          "value": "0"
+        },
+        {
+          "name": "vConsole_switch_y",
+          "value": "20"
+        },
+        {
+          "name": "a2hs_prompt_last_shown_ts",
+          "value": "1796872372522"
+        }
+      ]
+    },
+    {
+      "origin": "https://challenges.cloudflare.com",
+      "localStorage": [
+        {
+          "name": "fambase-device-id",
+          "value": "web-04c18b65-33fb-4feb-9e71-1ef838f366cb"
+        },
+        {
+          "name": "a2hs_prompt_last_shown_ts",
+          "value": "1796872373396"
+        },
+        {
+          "name": "cf.turnstile.u",
+          "value": "CiIj2g_uhzJd5WObsoGz3uhp0DVuBAN9C63jVtmPxpR1DRlm6USeAeYl0nKAxd2C4U2uua0-r-onQ8abq_Q3NKk-S1npZARYBTZ1oml39w"
+        }
+      ]
+    }
+  ]
+}

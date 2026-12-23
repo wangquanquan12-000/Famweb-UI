@@ -1,0 +1,6 @@
+2026/12/09-12:02:43.727 162a2cb Creating DB /Users/milespan/code/venus-webapp/e2e/.manual-profile/Default/IndexedDB/http_localhost_3000.indexeddb.leveldb since it was missing.
+2026/12/09-12:02:43.729 162a2cb Reusing MANIFEST /Users/milespan/code/venus-webapp/e2e/.manual-profile/Default/IndexedDB/http_localhost_3000.indexeddb.leveldb/MANIFEST-000001
+2026/12/09-12:02:44.177 162a2c9 Level-0 table #5: started
+2026/12/09-12:02:44.178 162a2c9 Level-0 table #5: 47953 bytes OK
+2026/12/09-12:02:44.179 162a2c9 Delete type=0 #3
+2026/12/09-12:02:44.179 162a2c2 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
