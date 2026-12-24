@@ -118,7 +118,7 @@ e2e/
 - `e2e/login/login.spec.ts`
   - 用固定验证码 2026 手机登录成功，跳到 `/conversation`
   - 已登录访问 `/conversation` 不会跳到登录页（依赖 setup 保存的登录态；没有登录态时跳过）
-- `e2e/conversation/`（会话模块，按功能分目录；登录态和接口全部由各目录的 `support.ts` 注入 / mock，不依赖真实后端）
+- `e2e/conversation/`（会话模块，按功能分目录；除 `real/` 真实链路冒烟外，登录态和接口全部由各目录的 `support.ts` 注入 / mock，不依赖真实后端）
   - `list/`（会话列表，共用 `../support.ts`）
     - `list.spec.ts`：排序（置顶 + 最近消息倒序）、未读 / @you / 直播 / 免打扰 / 置顶角标、网页访问提示、进入会话并返回、空态
     - `filter.spec.ts`：单聊/群聊快捷筛选、高级筛选（未读 / 直播 / 我的群 / 管理员群 / 版主群 / 订单会话）、标签筛选、刷新后保留、创建我的群入口规则
@@ -135,6 +135,9 @@ e2e/
     - `history-paging.spec.ts`：首屏只拉最新一页（pull_type=2, last_timetoken=0）、滚到顶按最旧消息 timetoken 逐页加载更早消息、has_next=false 后到顶不再请求、跨页无重复
     - `media.spec.ts`：选图弹出发送预览、上传签名（dm_image）、S3 上传目标、免费媒体发送请求体（media_list）与图片消息上屏；GIF 面板选中后发送 type 34 消息并上屏。S3 是第三方依赖，用 fetch stub 顶掉网络，签名/发送链路仍走应用真实代码（`mockHallMedia`）
     - 暂不覆盖：视频发送、群详情侧栏、付费媒体解锁
+  - `real/real-send.spec.ts`：群聊真实发送冒烟。用已保存登录态进真实测试群发带时间戳的文本消息，校验发送请求、服务端响应与上屏状态；需在 `e2e/.env.local` 配置 `E2E_REAL_GROUP_ID`（测试群 ID），没配或没登录态时跳过。消息会真实留在群里
+  - `real/real-list.spec.ts`：会话列表真实加载冒烟。真实列表有数据、测试群在列、点击进入群聊；前置同上
+  - `real/real-paid-media.spec.ts`：付费媒体真实发送冒烟。选 1 张图后 Who can see 选付费礼物（礼物随机选一个）发送锁定媒体，校验消息上屏；需群主账号且群已开启付费媒体，否则跳过。锁定媒体会真实留在群里
 - `e2e/live/live.spec.ts`
   - 群主用 Web Camera 开播；预览页和直播中都能点 Flip 翻转摄像头
   - 成员和主播在直播间互发消息，双方都能看到
